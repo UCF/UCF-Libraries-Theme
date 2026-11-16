@@ -1091,6 +1091,13 @@ add_action( 'rest_api_init', function () {
 
 } );
 
+/**
+ * Prevent Pantheon/browser caching of dynamic library REST endpoints.
+ *
+ * These endpoints serve transient-cached external API data
+ * (LibCal, Occuspace, LabStats, etc.) and must always
+ * bypass edge/browser caching.
+ */
 // Add no-cache headers to library REST API endpoints
 add_filter(
     'rest_pre_serve_request',
