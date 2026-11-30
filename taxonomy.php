@@ -23,8 +23,8 @@ Description: Taxonomy archive page.
 	<div id="title_bar" class="container">
 	 <!-- taxonomy.php -->
 		<div class="row">
-			<div class="col-sm-8">
-				<header><h1 class="display-3 fw-semibold mt-5 mb-3">Staff Directory</h1></header>
+      <div class="col-sm-8">
+				<header class="mt-4"><p class="fs-2 mb-2 fw-bold">Staff Directory</p></header>
 				<?php if (function_exists('dimox_breadcrumbs')) dimox_breadcrumbs(); ?>
 			</div><!-- col-sm-8 -->
 			<div class="col-sm-4">
@@ -61,9 +61,9 @@ Description: Taxonomy archive page.
                       <th><i class="fa fa-bookmark"></i> Title</th>
                       <th><i class="fa fa-graduation-cap"></i> Rank</th>
                       <th><i class="fa fa-university"></i> Department</th>
-                      <th style="min-width: 6.75em;"><i class="fa fa-book"></i> Subject</th>
+                      <th style="min-width: 7.5em;"><i class="fa fa-book"></i> Subject</th>
                       <th style="min-width: 10em;"><i class="fa fa-phone" aria-hidden="true"></i> Phone</th>
-                      <th style="min-width: 6em;"><i class="fa fa-envelope"></i> Email</th>
+                      <th style="min-width: 7em;"><i class="fa fa-envelope"></i> Email</th>
                     </tr>
                   </thead>
                   <tbody>

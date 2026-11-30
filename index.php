@@ -3,19 +3,19 @@
 	<div id="content" class="container">
 	<!-- index.php -->
 		<div class="row">
-			<div class="col-sm-8">
+			<div class="col-sm-7">
 				<header><h1><?php the_title(); ?></h1></header>
 				<?php if (function_exists('dimox_breadcrumbs')) dimox_breadcrumbs(); ?>
 			</div>
-			<div class="col-sm-4">
+			<div class="col-sm-5">
 				<div class="header-search"><?php get_search_form(); ?></div>
 			</div>
 		</div>
 		<div class="row">
-			<div class="col-sm-3">
+			<div class="col-md-3">
 				<?php get_sidebar(); ?>
 			</div>
-			<div class="col-sm-9">
+			<div class="col-md-9">
 				<?php if (have_posts()) : while (have_posts()) : the_post(); ?>
 				<?php	
 					$categories = get_the_category();

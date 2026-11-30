@@ -11,7 +11,7 @@ Description: Single staff member page.
 		<!-- single-staff template. -->
 		<div class="row">
 			<div class="col-sm-8">
-				<header><p class="h1 display-3 fw-semibold mt-5 mb-3">Staff Directory</p></header>
+				<header class="mt-4"><p class="fs-2 mb-2 fw-bold">Staff Directory</p></header>
 				<?php if (function_exists('dimox_breadcrumbs')) dimox_breadcrumbs(); ?>
 			</div>
 			<div class="col-sm-4">

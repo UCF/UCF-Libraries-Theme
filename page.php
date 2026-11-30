@@ -11,7 +11,7 @@ Description: Default Page.
 	<!-- Page.php -->
 		<div class="row">
 			<div class="col-md-7">
-				<header><h1 class="display-4 fw-semibold mt-4 mb-3"><?php the_title(); ?></h1></header>
+				<header><h1 class="fw-semibold mt-4 mb-3"><?php the_title(); ?></h1></header>
 				<?php if (function_exists('dimox_breadcrumbs')) dimox_breadcrumbs(); ?>
 			</div>
 			<div class="col-md-5">
