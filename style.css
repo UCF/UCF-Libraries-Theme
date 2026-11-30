@@ -6,7 +6,7 @@ Author URI: https://github.com/rciullo
 Description: This is the theme of University of Central Florida Libraries.
 Text Domain: UCFLibraries
 
-Version: 1.22.1
+Version: 1.22.2
 
 */
 @import url('https://fonts.googleapis.com/css?family=Droid+Sans:400,700|Roboto:500,700,400');
@@ -361,7 +361,7 @@ p.comment-form-url {   /* Removes Website URL field from post comments */
   position: relative;
 }
 
-.textwidget .glyphicon {
+.textwidget .fa{
   position: absolute;
   left: -20px;
   top: .2em;
@@ -877,7 +877,7 @@ padding: 12px 15px;
 
 .subpage-title { margin-top: 0; }
 .widget-title {
-  font-family: "Roboto";
+  font-family: 'oswald', sans-serif;
 	border-bottom: 4px solid #555;
   padding: 0 0 0.25em;
   font-size: 18px;
@@ -886,7 +886,7 @@ padding: 12px 15px;
   line-height: 1.1;
 }
 .widget-link {
-  font-family: "Roboto";
+  font-family: 'oswald', sans-serif;
   padding: 0 0 0.25em;
   font-size: 18px;
   margin: 10px auto;
@@ -1052,6 +1052,13 @@ padding: 12px 15px;
   position: relative;
   box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
 }
+
+.content-card h3{
+  font-family: "montserrat", sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
 .content-card > a{ 
   color: #fff; 
   text-decoration: none;
