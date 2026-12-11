@@ -1264,7 +1264,9 @@ function hiring_status($atts) {
   $departments = get_field('hiring_departments');
   $output = '';
   if ($departments) {
-    $output = '<dl class="dl-horizontal hiring-list">';
+    $output = '<div class="row justify-content-center">
+      <div class="col-xl-10 col-xxl-8 mb-4">
+        <ul class="list-group hiring-list">';
     foreach ($departments as $department) {
       if (get_field($department['value'].'_ops_url')){
         $hiring_url_ops = get_field($department['value'].'_ops_url');
@@ -1276,16 +1278,31 @@ function hiring_status($atts) {
       } else {
         $hiring_url_fws = '';
       }
-      $output .= '<dt>'.$department['label'].':</dt><dd><i class="fa fa-check-circle"></i> is actively seeking applications. <button class="btn btn-secondary" type="button" data-bs-toggle="modal" data-bs-target="#'.$department['value'].'">View Job Details</button>';
+      $output .= '<li class="list-group-item">
+        <div class="d-md-flex justify-content-between align-items-center">
+            <div>
+                <h3 class="h5 mb-1">'.$department['label'].'</h3>
+                <span class="text-success">
+                    <i class="fa-solid fa-circle-check"></i>
+                    Actively hiring
+                </span>
+            </div>
+
+            <div class="mt-2 mt-md-0">
+                <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#'.$department['value'].'">View Job Details</button>';
       if ($hiring_url_ops !='') {
         $output .= ' <a class="btn btn-primary" href="'.$hiring_url_ops.'" target="_blank">Apply (OPS)</a>';
       } 
       if ($hiring_url_fws !='') {
         $output .= ' <a class="btn btn-primary" href="'.$hiring_url_fws.'" target="_blank">Apply (FWS)</a>';
       }
-      $output .='</dd>';
+      $output .='</div>
+        </div>
+    </li>';
     }
-    $output .= '</dl>';
+    $output .= '</ul>
+  </div>
+</div>';
   } else {
     $output = '<p>No departments are actively hiring now. Thank you for your interest in the Libraries.</p>';
   }
