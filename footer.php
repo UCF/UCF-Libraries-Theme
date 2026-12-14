@@ -65,9 +65,9 @@
         <a class="vimeo-btn"  href="https://vimeo.com/ucflibraries" target="_blank"><i class="fa fa-vimeo-square"></i><span class="visually-hidden">Follow us on Vimeo</span></a>
 			</div>
 			<div class="brand">
-				<img src="<?php echo get_template_directory_uri() ?>/images/UILexternal_W_Libraries.png" alt="UCF Libraries"><br>
+				<img src="<?php echo get_template_directory_uri() ?>/images/Library-RGB-Bold-Gold-White-Text.png" alt="UCF Library"><br>
 			</div>
-			<p style="margin-top: 2em; text-align: center; color:#ccc;">Copyright ©<?php echo date("Y"); ?> UCF Libraries</p>
+			<p style="margin-top: 2em; text-align: center; color:#ccc;">Copyright ©<?php echo date("Y"); ?> UCF Library</p>
 		</footer>
 		<?php wp_footer(); ?>
 				<button
